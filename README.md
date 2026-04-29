@@ -1,20 +1,27 @@
-# Task Manager (Java)
+# Java CLI Task Manager
 
-A console-based Task Manager application designed with clean object-oriented structure and practical software engineering fundamentals suitable for junior FinTech-focused portfolios.
+A lightweight, robust command-line interface (CLI) application for efficient task management. Built to demonstrate clean Object-Oriented Programming (OOP) principles, efficient data handling, and persistent storage in core Java.
 
-## Technologies Used
+## 🚀 Key Features
 
-- Java
-- Object-Oriented Programming (OOP)
-- Collections Framework (`List`, sorting, searching)
-- File I/O (`BufferedReader`, `FileReader`, `FileWriter`, `PrintWriter`)
-- Exception Handling (`try-catch`, input validation, checked exceptions)
+* **Task Management:** Add, search, and track daily tasks with designated priority levels.
+* **Smart Sorting:** Automated task sorting utilizing custom comparative logic.
+* **Data Persistence:** Seamless loading and saving of tasks to flat files (CSV format).
+* **Session Analytics:** Real-time tracking of user operations and system queries.
 
-## Project Structure
+## 🛠️ Technical Highlights
 
-- `taskmanager/Task.java` - task domain model with validation and sorting behavior
-- `taskmanager/TaskManager.java` - business logic for task management, file operations, and statistics
-- `taskmanager/Main.java` - console user interface and application flow
+* **Architecture:** Clear separation of concerns implementing a basic Model-Service-UI pattern.
+* **Java Collections Framework:** Advanced list operations and custom sorting (`Comparable` interface).
+* **I/O Operations:** File streams and buffering (`BufferedReader`, `PrintWriter`) for reliable data storage.
+* **Resilience:** Comprehensive Exception Handling for strict input validation and file system error management.
+
+## 👥 Acknowledgments & Team
+
+Originally developed as a collaborative academic project in a team of 3 developers. 
+The current version has been individually refactored, translated to English, and restructured to align with clean code and industry OOP standards.
+
+## 💻 Quick Start
 
 ## How to Run
 
